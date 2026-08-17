@@ -4,9 +4,11 @@ A real-time Android application demonstrating the difference between **Cold Flow
 
 ## Demo Preview
 
-|                Initial Screen               |                    Theatre — Cold Flow                   |                   Netflix — Hot Flow                   |
-| :-----------------------------------------: | :------------------------------------------------------: | :----------------------------------------------------: |
-| ![Initial screen](screenshots/01-start.svg) | ![Cold Flow demonstration](screenshots/02-cold-flow.svg) | ![Hot Flow demonstration](screenshots/03-hot-flow.svg) |
+<p align="center">
+  <img src="./screenshots/01-start.svg" width="30%" alt="Initial Screen">
+  <img src="./screenshots/02-cold-flow.svg" width="30%" alt="Theatre Cold Flow">
+  <img src="./screenshots/03-hot-flow.svg" width="30%" alt="Netflix Hot Flow">
+</p>
 
 ## Concepts Demonstrated
 
