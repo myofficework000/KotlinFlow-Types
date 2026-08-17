@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="720" viewBox="0 0 360 720">
+  <rect width="360" height="720" rx="26" fill="#09090b"/>
+  <text x="22" y="48" fill="white" font-family="Arial" font-size="22" font-weight="700">Kotlin Flow Lab</text>
+  <text x="22" y="68" fill="#a1a1aa" font-family="Arial" font-size="12">Cold vs Hot in real time</text>
+  <text x="22" y="104" fill="#d4d4d8" font-family="Arial" font-size="12">Start A, wait 3 seconds, then start B.</text>
+  <rect x="16" y="126" width="328" height="255" rx="20" fill="#18181b"/>
+  <text x="32" y="158" fill="#f5b942" font-family="Arial" font-size="14" font-weight="700">THEATRE • COLD FLOW</text>
+  <text x="32" y="180" fill="#a1a1aa" font-family="Arial" font-size="11">Every ticket creates a separate show</text>
+  <g font-family="Arial"><rect x="30" y="198" width="300" height="76" rx="13" fill="#27272a"/><circle cx="46" cy="220" r="5" fill="#71717a"/><text x="58" y="225" fill="white" font-size="13" font-weight="700">Viewer A</text><rect x="255" y="207" width="60" height="28" rx="14" fill="#f5b942"/><text x="273" y="226" fill="white" font-size="10" font-weight="700">JOIN</text><text x="44" y="256" fill="#f5b942" font-size="22" font-weight="700">—</text></g>
+  <g font-family="Arial"><rect x="30" y="288" width="300" height="76" rx="13" fill="#27272a"/><circle cx="46" cy="310" r="5" fill="#71717a"/><text x="58" y="315" fill="white" font-size="13" font-weight="700">Viewer B</text><rect x="255" y="297" width="60" height="28" rx="14" fill="#f5b942"/><text x="273" y="316" fill="white" font-size="10" font-weight="700">JOIN</text><text x="44" y="346" fill="#f5b942" font-size="22" font-weight="700">—</text></g>
+  <rect x="16" y="397" width="328" height="255" rx="20" fill="#18181b"/>
+  <text x="32" y="429" fill="#e50914" font-family="Arial" font-size="14" font-weight="700">NETFLIX LIVE • HOT STATEFLOW</text>
+  <text x="32" y="451" fill="#a1a1aa" font-family="Arial" font-size="11">One broadcast is shared by all viewers</text>
+  <g font-family="Arial"><rect x="30" y="469" width="300" height="76" rx="13" fill="#27272a"/><text x="44" y="497" fill="white" font-size="13" font-weight="700">Viewer A</text><rect x="255" y="478" width="60" height="28" rx="14" fill="#e50914"/><text x="273" y="497" fill="white" font-size="10" font-weight="700">JOIN</text><text x="44" y="529" fill="#e50914" font-size="22" font-weight="700">—</text></g>
+  <g font-family="Arial"><rect x="30" y="559" width="300" height="76" rx="13" fill="#27272a"/><text x="44" y="587" fill="white" font-size="13" font-weight="700">Viewer B</text><rect x="255" y="568" width="60" height="28" rx="14" fill="#e50914"/><text x="273" y="587" fill="white" font-size="10" font-weight="700">JOIN</text><text x="44" y="619" fill="#e50914" font-size="22" font-weight="700">—</text></g>
+</svg>
